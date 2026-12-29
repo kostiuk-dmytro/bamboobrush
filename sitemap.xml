@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bamboobrush.se/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-plastfri-hero.jpg</image:loc></image:image>
@@ -51,9 +51,15 @@
   </url>
   <url>
     <loc>https://bamboobrush.se/produkter/tandborsthuvud-sonicare-bambu.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-sonicare-4-pack.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-fyra-huvuden.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-hasthar-fran-sidan.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-faste-sonicare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-ett-huvud.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandborsthuvud-bambu-forpackning.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bamboobrush.se/blogg/</loc>
