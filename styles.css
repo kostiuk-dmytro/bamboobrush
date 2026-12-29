@@ -288,6 +288,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
   font-size: .75rem; font-weight: 700; padding: 6px 14px; border-radius: 100px; z-index: 2; letter-spacing: .04em;
 }
 .product__thumbs { display: flex; gap: 12px; margin-top: 16px; }
+.product__thumbs--many { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
+.product__thumbs--many .thumb { width: 100%; }
 .thumb {
   width: 72px; height: 72px; border-radius: 14px; border: 2px solid var(--line); cursor: pointer;
   background: var(--white); box-shadow: var(--shadow-sm); transition: transform .15s, border-color .2s;

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bamboobrush.se/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-plastfri-hero.jpg</image:loc></image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://bamboobrush.se/produkter/bambutandborste-6-pack.html</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-6-pack.jpg</image:loc></image:image>
@@ -22,15 +22,26 @@
   </url>
   <url>
     <loc>https://bamboobrush.se/produkter/tandtrad-silke-bambu.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandtrad-silke-bambuburk-oppen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandtrad-silke-bambuburk-stangd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandtrad-silke-spole-och-lock.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/tandtrad-silke-forpackning.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bamboobrush.se/produkter/bambutandborste-4-pack-hasthar.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-4-pack.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborstar-hasthar-fyra-borstar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-stran-narbild.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-graverad-logga.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-en-borste.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-smaaskar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bamboobrush.se/assets/bambutandborste-hasthar-forpackning.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bamboobrush.se/produkter/tandkram-hydroxyapatit.html</loc>
